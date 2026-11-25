@@ -1,0 +1,7 @@
+/target
+/profiles
+/logs
+/state.json
+/state.json.bak-*
+Cargo.lock
+wireproxy-gui/

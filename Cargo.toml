@@ -1,0 +1,30 @@
+[package]
+name = "wireproxy-gui"
+version = "0.1.0"
+edition = "2021"
+description = "Desktop GUI manager for WireGuard profiles via WireProxy"
+
+[dependencies]
+eframe = "0.31"
+egui = "0.31"
+egui_extras = "0.31"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rfd = "0.15"
+arboard = "3"
+ureq = "2"
+url = "2"
+percent-encoding = "2"
+regex = "1"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "bmp", "webp"] }
+rqrr = "0.9"
+resvg = "0.45"
+chrono = "0.4"
+log = "0.4"
+which = "7"
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+strip = true
