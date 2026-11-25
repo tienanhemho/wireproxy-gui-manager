@@ -39,5 +39,6 @@ If you already have profiles and state in `wireproxy-gui/`, copy `wireproxy-gui\
 
 ## Auto Release (GitHub Actions)
 
-- Pushing to `main` / `master` automatically builds and updates the rolling **`latest`** GitHub Release with `wireproxy-gui-windows-x86_64.exe` and `SHA256SUMS.txt`.
-- Pushing a version tag (e.g. `git tag v0.1.0 && git push origin v0.1.0`) creates a versioned GitHub Release with auto-generated release notes.
+Workflow only runs on demand (not on normal code pushes):
+- Push a version tag (e.g. `git tag v0.1.0 && git push origin v0.1.0`) to create a versioned GitHub Release with `wireproxy-gui-windows-x86_64.exe`, `SHA256SUMS.txt`, and auto-generated release notes.
+- Or trigger manually from GitHub **Actions → Release → Run workflow** to update the **`latest`** Release.
