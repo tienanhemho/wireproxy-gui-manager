@@ -756,6 +756,14 @@ impl eframe::App for MainWindow {
                     ui.spinner();
                     ui.label(RichText::new("Auto-connecting...").color(Color32::from_rgb(235, 180, 60)));
                 }
+
+                ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
+                    ui.label(
+                        RichText::new(format!("v{}", env!("CARGO_PKG_VERSION")))
+                            .small()
+                            .color(Color32::GRAY),
+                    );
+                });
             });
             ui.add_space(4.0);
         });
@@ -1104,7 +1112,7 @@ impl eframe::App for MainWindow {
 pub fn viewport_options() -> eframe::NativeOptions {
     eframe::NativeOptions {
         viewport: egui::ViewportBuilder::default()
-            .with_title("WireProxy GUI Manager")
+            .with_title(format!("WireProxy GUI Manager v{}", env!("CARGO_PKG_VERSION")))
             .with_inner_size(Vec2::new(860.0, 520.0))
             .with_min_inner_size(Vec2::new(640.0, 360.0))
             .with_drag_and_drop(true),

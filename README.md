@@ -1,4 +1,4 @@
-# WireProxy GUI Manager (Rust)
+# WireProxy GUI Manager (Rust) `v0.1.0`
 
 Native Rust desktop application (built with `egui` / `eframe`) to manage WireGuard profiles and spawn local SOCKS5/HTTP proxies via [WireProxy](https://github.com/octeep/wireproxy).
 
