@@ -36,3 +36,8 @@ cargo test
 ## Migrating existing data from `wireproxy-gui/`
 
 If you already have profiles and state in `wireproxy-gui/`, copy `wireproxy-gui\profiles\` and `wireproxy-gui\state.json` to this root directory (or next to `wireproxy-gui.exe`).
+
+## Auto Release (GitHub Actions)
+
+- Pushing to `main` / `master` automatically builds and updates the rolling **`latest`** GitHub Release with `wireproxy-gui-windows-x86_64.exe` and `SHA256SUMS.txt`.
+- Pushing a version tag (e.g. `git tag v0.1.0 && git push origin v0.1.0`) creates a versioned GitHub Release with auto-generated release notes.
